@@ -8,7 +8,7 @@ def fetch_html(url):
     headers = {
         "User-Agent": (
             "Mozilla/5.0 (X11; Linux x86_64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "ApkaWebKit/537.36 (KHTML, like Gecko) "
             "Chrome/123.0.0.0 Safari/537.36"
         )
     }
@@ -43,7 +43,16 @@ def print_table(rows):
     for row in rows:
         print(format_row(row, widths))
 
+def main():
+    try:
+        html = fetch_html(EXCHANGE_URL)
+        rates = parse_rates(html)
+        if rates:
+            print_table(rates)
+        else:
+            print("Таблицю не знайдено або вона порожня.")
+    except requests.RequestException as e:
+        print(f"Помилка при отриманні даних: {e}")
+
 if name == "main":
-    html = fetch_html(EXCHANGE_URL)
-    rates = parse_rates(html)
-    print_table(rates)
+    main()

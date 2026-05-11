@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fc6eca62-89c0-471f-bd97-9fe24ac4cf76" name="Changes" comment="finnaly main">
-      <change afterPath="$PROJECT_DIR$/.idea/currency-rates.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requiretments" afterDir="false" />
+    <list default="true" id="fc6eca62-89c0-471f-bd97-9fe24ac4cf76" name="Changes" comment="finally fixed main code">
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -28,14 +22,26 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="feature/step-3-output" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "borodinau787-gif"
+  }
 }]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/borodinau787-gif/currency-rates.git",
+    "accountId": "20e51ae6-c28a-4b45-9d35-4a22dc4024ac"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
   <component name="ProjectId" id="3DZebF1Ihx6R87L5RqCwtDICzW4" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -50,7 +56,7 @@
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feature/step-1-fetch"
+    "git-widget-placeholder": "feature/step-4-main"
   },
   "keyToStringList": {
     "ChangesTree.GroupingKeys": [
@@ -97,11 +103,38 @@
       <option name="project" value="LOCAL" />
       <updated>1778494739830</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="fetch">
+      <option name="closed" value="true" />
+      <created>1778495939465</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778495939466</updated>
+    </task>
+    <task id="LOCAL-00005" summary="parse">
+      <option name="closed" value="true" />
+      <created>1778496004215</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1778496004215</updated>
+    </task>
+    <task id="LOCAL-00006" summary="output">
+      <option name="closed" value="true" />
+      <created>1778496071339</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1778496071347</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="finnaly main" />
-    <option name="LAST_COMMIT_MESSAGE" value="finnaly main" />
+    <MESSAGE value="parse" />
+    <MESSAGE value="output" />
+    <MESSAGE value="finally fixed main code" />
+    <option name="LAST_COMMIT_MESSAGE" value="finally fixed main code" />
   </component>
 </project>
