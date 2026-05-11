@@ -31,4 +31,4 @@ def parse_rates(html):
 if name == "main":
     html = fetch_html(EXCHANGE_URL)
     rates = parse_rates(html)
-    print(rates[:3])  # перевіряємо що парсинг працює
+    print(rates[:3])
