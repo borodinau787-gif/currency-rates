@@ -1,10 +1,8 @@
-
-
-
 import requests
 from bs4 import BeautifulSoup
 
 EXCHANGE_URL = "https://bank.gov.ua/ua/markets/exchangerates"
+COLUMNS = ["Код цифровий", "Код літерний", "Назва валюти", "Офіційний курс"]
 
 def fetch_html(url):
     headers = {
@@ -31,7 +29,21 @@ def parse_rates(html):
             rows.append([cells[0], cells[1], cells[3], cells[4]])
     return rows
 
+def format_row(values, widths):
+    parts = [f" {v:<{w}} " for v, w in zip(values, widths)]
+    return "|" + "|".join(parts) + "|"
+
+def print_table(rows):
+    all_rows = [COLUMNS] + rows
+    widths = [max(len(r[i]) for r in all_rows) + 2 for i in range(len(COLUMNS))]
+    separator = "-" * (sum(w + 3 for w in widths) + 1)
+
+    print(format_row(COLUMNS, widths))
+    print(separator)
+    for row in rows:
+        print(format_row(row, widths))
+
 if name == "main":
     html = fetch_html(EXCHANGE_URL)
     rates = parse_rates(html)
-    print(rates[:3])
+    print_table(rates)
