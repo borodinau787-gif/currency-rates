@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 EXCHANGE_URL = "https://bank.gov.ua/ua/markets/exchangerates"
 
 COLUMNS = ["Код цифровий", "Код літерний", "Назва валюти", "Офіційний курс"]
-COL_WIDTHS = [14, 14, 42, 16]
+COL_WIDTHS = [14, 14, 44, 16]
 
 
 def fetch_html(url):
